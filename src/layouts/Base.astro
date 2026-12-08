@@ -1,0 +1,6 @@
+---
+import '../styles/global.css';
+const {title='ExchangeOpsLab',description='Tested guidance for Exchange, Microsoft 365 and PowerShell'}=Astro.props;
+---
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width"/><meta name="description" content={description}/><link rel="canonical" href={Astro.url}/><title>{title}</title></head><body>
+<header class="top"><div class="wrap"><a class="brand" href="/">ExchangeOpsLab</a><nav class="nav"><a href="/blog/">Blog</a><a href="/#services">Services</a><a href="/about/">About</a></nav></div></header><slot/><footer><div class="wrap"><strong>ExchangeOpsLab</strong><p>Practical guidance for Exchange, Microsoft 365, hybrid mail flow and PowerShell.</p><small>Technical content must be validated for each environment.</small></div></footer></body></html>
